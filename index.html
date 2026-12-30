@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>clip-typer 隐私政策 / Privacy Policy</title>
+<style>
+  :root { --blue: #2b6bf3; --navy: #102a56; --muted: #4a5d7a; --line: #e3ebfa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif; color: var(--navy); background: #f4f8ff; line-height: 1.75; }
+  header { background: linear-gradient(135deg, #3a80ff, #2054c8); color: #fff; padding: 48px 24px 40px; }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  header h1 { margin: 0 0 8px; font-size: 32px; }
+  header p { margin: 0; opacity: .9; }
+  main { max-width: 880px; margin: 28px auto 64px; padding: 0 24px; }
+  section { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 26px 30px; margin-bottom: 18px; box-shadow: 0 6px 24px rgba(20, 50, 110, .05); }
+  h2 { font-size: 22px; margin: 0 0 14px; }
+  h3 { font-size: 17px; margin: 22px 0 8px; color: var(--blue); }
+  p, li { color: var(--muted); font-size: 15.5px; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  code { background: #eef4ff; color: #1c4ab8; padding: 2px 6px; border-radius: 5px; font-family: Consolas, monospace; font-size: 14px; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .lang { display: flex; gap: 10px; margin-bottom: 18px; }
+  .lang a { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; font-size: 14px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
+  footer { text-align: center; color: #7b8aa5; font-size: 13px; padding: 0 24px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>clip-typer 隐私政策 / Privacy Policy</h1>
+    <p>生效日期 / Effective date：2026-12-30</p>
+  </div>
+</header>
+<main>
+  <div class="lang"><a href="#zh">中文</a><a href="#en">English</a></div>
+
+  <section id="zh">
+    <h2>中文</h2>
+    <p>clip-typer（以下简称“本应用”）是一款在 Windows 本地运行的打字模拟工具。我们非常重视你的隐私，本政策说明本应用如何处理与你有关的信息。</p>
+
+    <h3>1. 我们不收集任何个人信息</h3>
+    <p>本应用不收集、不存储、不上传、不共享任何个人信息、账号信息、设备标识、使用统计或遥测数据。本应用没有服务器，也不会连接任何网络服务。</p>
+
+    <h3>2. 剪贴板与输入内容</h3>
+    <p>只有在你在本应用界面中主动点击“输入剪贴板内容”或通过热键/托盘菜单触发输入时，本应用才会读取当前剪贴板中的文本，并将其保存在本机内存中，用于模拟键盘逐字输入到你选择的前台窗口。</p>
+    <ul>
+      <li>输入内容仅在内存中处理，不会写入日志或磁盘（你选择的 .md 文件本身除外）。</li>
+      <li>输入完成后，本应用不会继续读取或上传你的剪贴板内容。</li>
+    </ul>
+
+    <h3>3. 本地配置</h3>
+    <p>本应用会在你的电脑本地保存设置（如字符间隔、错别字个数、热键等）以及首次启动指引标记，路径为：<br><code>%APPDATA%\clip-typer\config.json</code> 和 <code>%APPDATA%\clip-typer\welcomed</code>。这些文件仅保存在你的设备上，不包含你的剪贴板或输入内容。</p>
+
+    <h3>4. 系统功能与权限</h3>
+    <p>为了完成你主动发起的操作，本应用会在本机使用以下 Windows 功能：</p>
+    <ul>
+      <li>全局热键：监听你设置的热键（默认 Ctrl+Alt+V / F9 / F10），以便开始、暂停或停止输入；</li>
+      <li>模拟键盘输入：在你触发开始后，向前台窗口发送逐字按键和退格操作；</li>
+      <li>系统托盘：在输入开始后让窗口收起并在右下角托盘继续运行；</li>
+      <li>文件选择：仅在你主动选择 Markdown 文件时读取该文件内容。</li>
+    </ul>
+    <p>本应用不会安装驱动、不申请管理员权限、不设置开机自启、不修改系统设置。</p>
+
+    <h3>5. 第三方共享</h3>
+    <p>由于本应用不收集任何数据，因此不存在向第三方出售、出租或共享数据的情形，也不集成任何第三方广告或分析 SDK。</p>
+
+    <h3>6. 儿童隐私</h3>
+    <p>本应用不面向儿童收集任何信息，也不包含任何用户生成内容、广告或内购功能。</p>
+
+    <h3>7. 政策更新</h3>
+    <p>如果本应用未来增加联网或数据相关功能，我们会更新本政策并在新版本中说明。本政策的最新版本可通过本页面查看。</p>
+
+    <h3>8. 联系我们</h3>
+    <p>如对本政策有疑问，可通过 Microsoft Store 产品详情页的“应用支持”入口，或在本应用的 GitHub 仓库提交 Issue：<a href="https://github.com/xiaorunbao/clip-typer/issues">github.com/xiaorunbao/clip-typer/issues</a>。</p>
+  </section>
+
+  <hr>
+
+  <section id="en">
+    <h2>English</h2>
+    <p>clip-typer ("the App") is a locally running Windows typing simulator. We respect your privacy, and this policy explains how the App handles information about you.</p>
+
+    <h3>1. No personal data collected</h3>
+    <p>The App does not collect, store, upload, or share any personal information, account data, device identifiers, usage statistics, or telemetry. The App has no servers and does not connect to any network service.</p>
+
+    <h3>2. Clipboard and input content</h3>
+    <p>The App reads the current clipboard text only when you explicitly click "Type clipboard", press the hotkey, or use the tray menu to start typing, and keeps it in local memory to simulate keystrokes into the foreground window you choose.</p>
+    <ul>
+      <li>Input content is processed in memory only and is never written to logs or disk (except the .md file you explicitly choose to open).</li>
+      <li>After typing finishes, the App does not continue reading or uploading clipboard content.</li>
+    </ul>
+
+    <h3>3. Local settings</h3>
+    <p>The App stores your preferences (delay range, typo count, hotkeys, etc.) and a first-run guide flag locally at <code>%APPDATA%\clip-typer\config.json</code> and <code>%APPDATA%\clip-typer\welcomed</code>. These files stay on your device and never contain your clipboard or typed content.</p>
+
+    <h3>4. System features and permissions</h3>
+    <ul>
+      <li>Global hotkeys: listen for your configured hotkeys (default Ctrl+Alt+V / F9 / F10) to start, pause, or stop typing;</li>
+      <li>Simulated keyboard input: after you start typing, send character keys and backspaces to the foreground window;</li>
+      <li>System tray: hide the window to the notification area while typing continues in the background;</li>
+      <li>File picker: read a Markdown file only when you explicitly choose it.</li>
+    </ul>
+    <p>The App installs no drivers, requests no administrator privileges, adds no startup entries, and does not modify system settings.</p>
+
+    <h3>5. Third parties</h3>
+    <p>Because the App collects no data, it does not sell, rent, or share data with third parties and includes no third-party advertising or analytics SDKs.</p>
+
+    <h3>6. Children's privacy</h3>
+    <p>The App does not collect information from children and contains no user-generated content, ads, or in-app purchases.</p>
+
+    <h3>7. Policy changes</h3>
+    <p>If future versions add network or data-related features, we will update this policy and describe the changes in the release notes. The latest version of this policy is always available on this page.</p>
+
+    <h3>8. Contact</h3>
+    <p>If you have questions about this policy, use the support link on the Microsoft Store product page or open an issue at <a href="https://github.com/xiaorunbao/clip-typer/issues">github.com/xiaorunbao/clip-typer/issues</a>.</p>
+  </section>
+</main>
+<footer>© 2026 clip-typer</footer>
+</body>
+</html>
